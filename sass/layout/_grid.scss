@@ -1,0 +1,38 @@
+.gridPeople {
+  width: 100%;
+  max-width: 500px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: center;
+  position: relative;
+
+  &::after {
+    content: url(/img/ellipse.png);
+    position: absolute;
+    align-items: center;
+  }
+
+  [class^="people-"] {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .people-3 {
+    grid-row: span 2;
+    transform: translateY(-120px);
+  }
+
+  .people-2 {
+    transform: translateY(-120px);
+  }
+
+  .people-5 {
+    transform: translateY(-245px);
+  }
+
+  .people-4 {
+    transform: translateY(-120px);
+  }
+}

@@ -1,0 +1,42 @@
+.hero {
+  padding-top: 5px;
+  padding-bottom: 20px;
+  margin-left: 30px;
+  display: flex;
+  justify-content: space-between;
+  &__content {
+    width: 45%;
+    padding-top: 50px;
+    h1 {
+      font-family: $secondary-font;
+      color: $white;
+      font-size: 50px;
+      line-height: 70px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+  }
+  &__desc {
+    color: $grey;
+    font-weight: 300;
+    font-size: 16px;
+    max-width: 87%;
+    margin-bottom: 140px;
+  }
+  &__buttons {
+    margin-bottom: 140px;
+    & ul {
+      display: flex;
+      list-style: none;
+      justify-content: stretch;
+      align-items: center;
+      gap: 30px;
+
+      a {
+        color: $white;
+        font-weight: 200;
+        margin-bottom: 0px;
+      }
+    }
+  }
+}

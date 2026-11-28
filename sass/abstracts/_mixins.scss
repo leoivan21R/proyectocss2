@@ -38,3 +38,21 @@
     }
   }
 }
+
+@mixin reset-list() {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+@mixin button() {
+  display: inline-block;
+  background-color: $pink;
+  color: $white;
+  padding: 10px 45px;
+  border-radius: 16px;
+  font-weight: 100;
+  text-decoration: none;
+}

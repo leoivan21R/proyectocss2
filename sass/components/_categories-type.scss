@@ -1,0 +1,21 @@
+.categories-type {
+  width: 98%;
+  display: flex;
+  justify-content: space-evenly;
+  &__item {
+    display: flex;
+    align-items: center;
+    &-img {
+      width: 45px;
+      height: auto;
+      display: block;
+    }
+    & f3 {
+      width: 80px;
+      color: $white;
+      font-weight: 500;
+      font-size: 13px;
+      gap: 8px;
+    }
+  }
+}

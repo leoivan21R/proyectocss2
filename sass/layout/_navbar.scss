@@ -1,0 +1,30 @@
+nav.pricipalnav {
+  ul {
+    @include reset-list();
+    gap: 50px;
+    a {
+      align-items: center;
+      display: inline-block;
+      color: $grey;
+      text-decoration: none;
+      font-weight: 200;
+      font-size: 18px;
+      position: relative;
+      margin-bottom: 60px;
+      &.active,
+      &:hover {
+        color: $white;
+
+        &::before {
+          content: "";
+          position: absolute;
+          height: 2px;
+          background-color: #db2a6b;
+          width: 50%;
+          bottom: -10px;
+          left: 10%;
+        }
+      }
+    }
+  }
+}
